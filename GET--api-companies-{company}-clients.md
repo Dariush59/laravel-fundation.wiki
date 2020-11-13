@@ -56,3 +56,9 @@
     }
 }
 ```
+
+```
+{
+    "data": "There is no client"
+}
+```
