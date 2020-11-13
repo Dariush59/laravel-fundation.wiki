@@ -1,4 +1,5 @@
 payload
+```
 {
    "name":"Company Name 1", 
    "street_address":"Krumtappen", 
@@ -9,8 +10,9 @@ payload
    "status":true, 
    "vat_no": "1234433"
 }
-
+```
 Response: on success 201
+```
 {
     "message": "Company created successfully",
     "data": {
@@ -25,3 +27,4 @@ Response: on success 201
         "id": 3
     }
 }
+```
